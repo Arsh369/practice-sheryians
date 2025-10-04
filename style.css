@@ -1,0 +1,134 @@
+@font-face {
+  font-family: "rubik";
+  src: url(rubik.woff2);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: rubik;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+main {
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  background-color: #fdf2e9;
+}
+#logo {
+  height: 5vh;
+  width: 10vw;
+  padding: 1rem;
+  background-image: url(omnifood-logo.png);
+  background-size: 13rem;
+  background-position: left;
+  background-repeat: no-repeat;
+}
+nav {
+  height: 8vh;
+  width: 100vw;
+  background-color: #fdf2e9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  list-style: none;
+  font-size: 20px;
+  color: black;
+  font-weight: 500;
+}
+nav ul li a {
+  text-decoration: none;
+  color: black;
+}
+nav ul li a:hover {
+  color: #e67e22;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid #e67e22;
+}
+#btn1:hover {
+  background-color: #de9453;
+}
+#btn3:hover {
+  background-color: #de9453;
+}
+#btn2:hover {
+  background-color: rgb(214, 212, 212);
+}
+#left {
+  width: 50%;
+  background-color: #fdf2e9;
+  height: 92vh;
+  padding: 6rem 2rem;
+}
+
+#left h1 {
+  font-size: 5vw;
+  font-weight: 500;
+  margin-bottom: 20px;
+  font-weight: 700;
+  line-height: 6.5rem;
+}
+
+#left p {
+  font-size: 1.5vw;
+  font-weight: 500;
+  margin-bottom: 40px;
+  font-weight: 100;
+}
+#btn1 {
+  padding: 1rem 2rem;
+  font-size: 1.5vw;
+  border-radius: 0.5rem;
+  border: none;
+  color: white;
+  background-color: #e67e22;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.buttons {
+  display: flex;
+  gap: 2rem;
+}
+
+#btn2 {
+  padding: 1rem 2rem;
+  font-size: 1.5vw;
+  border-radius: 0.5rem;
+  border: none;
+  font-weight: 600;
+  color: black;
+  background-color: white;
+  cursor: pointer;
+}
+
+#btn3 {
+  padding: 1rem 2rem;
+  font-size: 1.5vw;
+  border-radius: 0.5rem;
+  border: none;
+  color: white;
+  background-color: #e67e22;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#img1 {
+  position: absolute;
+  top: -4%;
+  left: 50%;
+  scale: 0.7;
+}
